@@ -1,6 +1,6 @@
 # サイト方針
 
-[日本語トップ](../README.md) | [English Version](../en/policy.md)
+[日本語トップ](../README.md)
 
 ## 設計目的
 
