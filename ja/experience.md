@@ -1,4 +1,3 @@
-```markdown
 # 実務経験
 
 [日本語トップ](../README.md)
