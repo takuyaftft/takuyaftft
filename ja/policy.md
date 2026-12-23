@@ -1,4 +1,3 @@
-```markdown
 # サイト方針
 
 [日本語トップ](../README.md) | [English Version](../en/policy.md)
