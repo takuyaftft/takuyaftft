@@ -1,23 +1,31 @@
-```markdown
 # Takuya Fujimaki Portfolio
 
-[日本語版](README.md) | [Site Policy](en/policy.md)
+[日本語版](README.md)
 
-Portfolio of Takuya Fujimaki, a 3rd-year undergraduate student (Class of 2028, Norimatsu Laboratory) in the Department of Electronic and Physical Systems, Faculty of Science and Engineering, Waseda University. It summarizes hands-on web development experience, semiconductor and LSI design fundamentals, and "Hypothesis -> Execution -> Verification -> Systematization" in a ~100-member organization, focusing on end-to-end ownership from upstream framing to large-scale service improvement.
+This is the portfolio of a 3rd-year undergraduate student in the Department of Electronic and Physical Systems, School of Fundamental Science and Engineering, Waseda University (Expected Graduation: 2028, Norimatsu Laboratory). Grounded in hands-on web development experience, expertise in semiconductors and LSI design, and driving the "Hypothesis → Execution → Verification → Systematization" cycle in a 100-member organization, this site summarizes my approach to taking end-to-end ownership from upstream planning to large-scale service improvement and execution.
+
+## Contents
+
+- [Site Policy](en/policy.md)
+- [Work Experience](en/experience.md)
+- [Academic & Research](en/academic.md)
+- [Leadership & Planning](en/leadership.md)
+- [Creative, Data Thinking & Qualifications](en/interests.md)
 
 ## Summary of Strengths
 
-- **Operations & Observability**: 2 years of engineering internship experience maintaining production systems and designing/implementing logging with PHP, MySQL, JavaScript, and Git
-- **Domain Depth & Trade-offs**: Hardware-adjacent foundations including LSI ALU design, solid-state physics modeling, and edge-processor trade-off analysis
-- **Execution & Systematization**: Built recruitment mechanisms in a ~100-member organization, reaching a record 115 joins against a target of 100
-- **English & Breadth**: TOEIC 730 (targeting 800+), strictly separated JP/EN pages, AI workflow automation, media production, and quantitative analysis
+- **Practice & Observability**: Handled web service maintenance and operations, as well as logging feature design and implementation, using PHP, MySQL, JavaScript, and Git during a 2-year engineering internship
+- **Expertise & Design**: Built hardware-oriented foundations and trade-off analysis skills through LSI (ALU design), solid-state physics modeling, and edge processor studies
+- **Execution & Systematization**: Built repeatable mechanisms in a ~100-member organization to achieve a record-high 115 new recruits against a target of 100
+- **English & Multidisciplinary Curiosity**: TOEIC 730 (targeting 800+), fully separated Japanese/English structure, with interests in AI workflow automation, video production, and data analysis
 
-## Site Navigation Map
+## Site Map
 
 ```text
 README_en.md (English Top)
  ├── en/policy.md (Site Policy)
- ├── en/experience.md (Experience)
+ ├── en/experience.md (Work Experience)
  ├── en/academic.md (Academic & Research)
- ├── en/leadership.md (Leadership & Concepts)
- └── en/interests.md (Creative, Data & Qualifications)
+ ├── en/leadership.md (Leadership & Planning)
+ └── en/interests.md (Creative, Data Thinking & Qualifications)
+```
