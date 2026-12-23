@@ -1,8 +1,16 @@
 # 藤巻 拓也 ポートフォリオ
 
-[English Version](README_en.md) | [サイト方針](ja/policy.md)
+[English Version](README_en.md) 
 
 早稲田大学 基幹理工学部 電子物理システム学科 3年（2028年卒業予定・乗松研究室）のポートフォリオです。Web開発の実務経験、半導体・LSI設計の専門性、100名規模の組織運営における「仮説→実行→検証→仕組化」を軸に、上流工程から大規模サービスの改善・推進まで一貫して担う姿勢をまとめています。
+
+## 目次（各詳細ページ）
+
+- [サイト方針](ja/policy.md)
+- [実務経験](ja/experience.md)
+- [学業・研究](ja/academic.md)
+- [組織運営・企画構想](ja/leadership.md)
+- [クリエイティブ・データ思考・資格等](ja/interests.md)
 
 ## 強みの要約
 
